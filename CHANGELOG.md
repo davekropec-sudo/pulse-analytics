@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05
+
+- Accumulated float drift showed up in monthly reports.
+
 ## 2026-12-03
 
 - Left over from the retry refactor.
