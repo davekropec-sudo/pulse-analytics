@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08
+
+- Config with no optional keys used to throw.
+
 ## 2026-12-05
 
 - Accumulated float drift showed up in monthly reports.
